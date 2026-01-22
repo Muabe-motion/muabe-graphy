@@ -1,0 +1,14 @@
+targets:
+  $default:
+    sources:
+      - lib/**
+      - $package$
+    builders:
+      reflectable_builder:reflectable_builder:
+        generate_for:
+          - lib/src/scenario/scenario_controllers.dart
+          - lib/src/role/roles.dart
+          - lib/src/quark/combine.dart
+          - lib/src/actor/actors.dart
+          - lib/src/scene/scenes.dart
+          - lib/src/detector/detectors.dart

@@ -1,0 +1,7 @@
+include: package:lint/analysis_options.yaml
+
+analyzer:
+  exclude:
+    - "**.reflectable.dart"
+
+linter:
